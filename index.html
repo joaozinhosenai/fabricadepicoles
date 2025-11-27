@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gerenciamento de Picolés</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div id="app">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h1 class="sidebar-title">Picolés</h1>
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <span class="menu-icon">☰</span>
+                </button>
+            </div>
+
+            <nav class="sidebar-nav">
+                <button class="nav-item active" data-page="home">
+                    <span class="nav-icon">🏠</span>
+                    <span class="nav-label">Dashboard</span>
+                </button>
+                <button class="nav-item" data-page="cadastros">
+                    <span class="nav-icon">⚙️</span>
+                    <span class="nav-label">Cadastros</span>
+                </button>
+                <button class="nav-item" data-page="producao">
+                    <span class="nav-icon">📦</span>
+                    <span class="nav-label">Produção</span>
+                </button>
+                <button class="nav-item" data-page="vendas">
+                    <span class="nav-icon">🛒</span>
+                    <span class="nav-label">Vendas</span>
+                </button>
+                <button class="nav-item" data-page="relatorios">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Relatórios</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p class="version">v1.0.0</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Bar -->
+            <div class="top-bar">
+                <h2 class="page-title">Sistema de Gerenciamento de Picolés</h2>
+                <button class="logout-btn" id="logoutBtn">Sair</button>
+            </div>
+
+            <!-- Content Area -->
+            <div class="content-area" id="contentArea">
+                <!-- Pages will be loaded here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
